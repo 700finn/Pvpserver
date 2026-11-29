@@ -1,0 +1,16 @@
+name: PvPClub
+main: de.pvpclub.PvPClub
+version: 1.0.0
+api-version: '1.21'
+description: Queue-basiertes PvP-System mit automatisch generierten Arenen
+commands:
+  queue:
+    description: Öffnet das Queue-Menü
+    usage: /queue
+  leavequeue:
+    description: Verlässt die aktuelle Queue
+    usage: /leavequeue
+permissions:
+  pvpclub.build:
+    description: Darf in der Lobby Blöcke setzen/abbauen und Items verschieben
+    default: op
